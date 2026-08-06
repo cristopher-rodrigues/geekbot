@@ -1,0 +1,51 @@
+Date,Task
+"Fri, 07-31-2026",MISSING GEEKBOT ENTRY
+"Thu, 07-30-2026",MISSING GEEKBOT ENTRY
+"Wed, 07-29-2026",MISSING GEEKBOT ENTRY
+"Tue, 07-28-2026",MISSING GEEKBOT ENTRY
+"Mon, 07-27-2026",MISSING GEEKBOT ENTRY
+"Fri, 07-24-2026",MISSING GEEKBOT ENTRY
+"Thu, 07-23-2026",finished and deployed address change prompt and did lots of reviews
+"Wed, 07-22-2026",worked on change address and did code reviews
+"Tue, 07-21-2026","- finished skip next shipment prompt
+- worked on <a target=""_blank"" href=""https://app.shortcut.com/dough-dog/story/3268/v1-6-cancel-flow-prompt-change-address-shinesty"">3268/v1-6-cancel-flow-prompt-change-address-shinesty </a>
+- did some code reviews
+- call about AI reviews"
+"Mon, 07-20-2026","- worked on skip next shipment prompt
+- wrapped up the weekend work
+- did some code reviews"
+"Fri, 07-17-2026","- paired with Daniel on:
+- wrapped up and finished group subscriptions fetch (to combine the new changes to the standalone cancel flow subs)
+- finished abandoned step taken
+- kicked off <a target=""_blank"" href=""https://app.shortcut.com/dough-dog/story/3265/v1-3-cancel-flow-prompt-skip-next-shipment-shinesty"">app.shortcut.com/dough-dog/story/3265/v1-3-cancel-flow-prompt-skip-next-shipment-shinesty </a> (will finish today :crossed_fingers:)
+- updated Gantt plan"
+"Thu, 07-16-2026","finished all gantt stories and tests with Daniel, kicked of `Frequency based pause` (pausing today tho)"
+"Wed, 07-15-2026",worked on change theme prompt and helped Daniel
+"Tue, 07-14-2026","(same) Worked on change variant and open order prompts, helped Daniel cancel flow stuff"
+"Mon, 07-13-2026","(same) Worked on change variant and open order prompts, helped Daniel cancel flow stuff"
+"Fri, 07-10-2026","Worked on change variant and open order prompts, helped Daniel on gantt plan for cancel flow"
+"Thu, 07-09-2026","- reviewed PRs
+- worked on cancel flow
+- worked on estimates for cancel flow"
+"Wed, 07-08-2026","- reviewed PRs
+- worked on cancel flow
+- kicked off estimates for cancel flow"
+"Tue, 07-07-2026","- deployed and test cancel flow to staging
+- reviewed and wrapped up $ amount offer
+- worked pause `for X months prompt`
+- reviewed prs
+- helped people"
+"Mon, 07-06-2026","- reviewed PR
+- finished $ amount offer
+- helped Dani
+- Kicked off pause prompt"
+"Fri, 07-03-2026","- pr review
+- work on % offer resilience to payment retry
+- kicked off $ offer"
+"Thu, 07-02-2026","- did lots of reviews
+- fixed and deployed % offer
+- helped Daniel on cancel flow changes"
+"Wed, 07-01-2026","- did lots of reviews
+- deployed and start the tests for % offers in staging
+- helped define pay-now with Bruno
+- helped Daniel on the data model change for cancel flow requested by David"

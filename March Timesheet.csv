@@ -1,0 +1,55 @@
+Date;Working hours;Task
+Tue, 03-31-2026;13;"- reviewed PRs
+- worked on sc-2631/fan-in-checkout-processing-replace-dual"
+Mon, 03-30-2026;15;"- reviewed PRs
+- worked on sc-2631/fan-in-checkout-processing-replace-dual"
+Sat, 03-29-2026;12;refactor storefront processing https://github.com/DoughDog/doughdog-api/pull/692
+Sat, 03-28-2026;11;refactor storefront processing https://github.com/DoughDog/doughdog-api/pull/692
+Fri, 03-27-2026;8;worked on sc-2631/fan-in-checkout-processing-replace-dual
+Thu, 03-26-2026;8;"- worked on smokes redesign
+- helped Bruno with smoke issues
+- started inventory issues"
+Wed, 03-25-2026;8;"- reviewed prs
+- worked with daniel
+- helped bruno on the reporting bug"
+Tue, 03-24-2026;8;"- planned stories
+- reviewed prs
+- helped daniel
+- helped bruno"
+Mon, 03-23-2026;8;"- paired with Eben
+- did lots of code reviews
+- finished and deployed sc-2447/create-daily-bot-workflow-to-post-main-prod"
+Sat, 03-21-2026;8;"review and followed up in all Eben's PRs
+helped Daniel with smokes for swap and add-ons
+merged and deployed sc-2285/task-0-verify-inventory-activation-at-slack-notification
+kicked off sc-2447/create-daily-bot-workflow-to-post-main-prod"
+Fri, 03-20-2026;8;PATERNITY LEAVE
+Thu, 03-19-2026;8;"- review and followed up in all Eben's PRs
+- helped Daniel with smokes for swap and add-ons
+- merged and deployed sc-2285/task-0-verify-inventory-activation-at-slack-notification
+- kicked off sc-2447/create-daily-bot-workflow-to-post-main-prod"
+Wed, 03-18-2026;8;PATERNITY LEAVE
+Tue, 03-17-2026;8;- supported Daniel, Bruno and Anderson on their stories
+Mon, 03-16-2026;8;"- reviewed Prs for people
+- followed up with the team to get updates from last week"
+Fri, 03-13-2026;8;PATERNITY LEAVE
+Thu, 03-12-2026;8;PATERNITY LEAVE
+Wed, 03-11-2026;8;PATERNITY LEAVE
+Tue, 03-10-2026;8;PATERNITY LEAVE
+Mon, 03-09-2026;8;PATERNITY LEAVE
+Sat, 03-07-2026;8;run smokes and acceptance for sc-2276/task-1-fix-cancelorder-filter-c1 & carry Anderson PR#640 (fix tests, configurations): merge, deploy and run acceptance in staging - local acceptance is pending
+Fri, 03-06-2026;8;Worked on sc-2276/task-1-fix-cancelorder-filter-c1 and reviewed PRs
+Thu, 03-05-2026;8;"- reviewed a bunch of PRs
+- worked on <a target=""_blank"" href=""https://app.shortcut.com/dough-dog/story/2276/task-1-fix-cancelorder-filter-c1"">sc-2276/task-1-fix-cancelorder-filter-c1 </a>
+- supported people with their stuff"
+Wed, 03-04-2026;8;"- reviewed a bunch of PRs
+- supported Daniel with Prs, merges and deploys
+- finished fixing the smokes and merged the PRs
+- started on <a target=""_blank"" href=""https://app.shortcut.com/dough-dog/story/2276/task-1-fix-cancelorder-filter-c1"">sc-2276/task-1-fix-cancelorder-filter-c1 </a> (hoping to get this finished today!)
+- helped Anderson with Klaviyo (pr review, deploy and acceptance)"
+Tue, 03-03-2026;8;"- reviewed Prs / support people with their stuff
+- fixed smokes and figured inventory issues"
+Mon, 03-02-2026;8;"- reviewed Prs / support people with their stuff
+- started fixing smokes
+- almost done with slack notification for inventory issues"
+Sun, 03-01-2026;8;reviewed local SQS proxier for Anderson - finished smokes for sc-2285 - merged pr for sc-2285 - deployed smokes and api to staging

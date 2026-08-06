@@ -1,0 +1,9 @@
+date,hours,task
+# Exceções do mês: fins de semana trabalhados e dias úteis com horas != 8.
+# - date: YYYY-MM-DD | hours: número (0 = folga/não cobrar) | task: descrição (opcional p/ dia útil)
+# - Dia útil já no geekbot: hours sobrescreve as 8h; task (se preenchida) substitui a descrição.
+# - Fim de semana: linha nova, preencha a task.
+# Exemplos (apague e use os seus):
+# 2026-06-06,5,deploy de sábado
+# 2026-06-10,10,
+# 2026-06-12,0,folga
